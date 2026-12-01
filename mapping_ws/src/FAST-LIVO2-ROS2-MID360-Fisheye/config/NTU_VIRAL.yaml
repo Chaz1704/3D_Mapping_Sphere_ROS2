@@ -50,6 +50,12 @@
       b_acc_cov: 0.0001 # 0.1
       b_gyr_cov: 0.0001 # 0.1
 
+    performance:
+      frame_dropping_enabled: false
+      max_processing_time_ms: 3000.0
+      max_lidar_buffer_size: 10
+      max_imu_buffer_size: 50
+
     lio:
       max_iterations: 5
       dept_err: 0.02
